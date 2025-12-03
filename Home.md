@@ -35,7 +35,7 @@ The project is typically divided into specific packages to separate concerns. Be
 
 ---
 
-## 2. Dependency Injection & Lombok
+## 2. Dependency Injection
 Dream-Platform uses **Okaeri-Injector** for DI. The standard practice is **Constructor Injection**.
 
 ### Using Lombok
@@ -95,7 +95,7 @@ public class ProfileService {
 
 ---
 
-## 3. Configuration with Dream-Notice
+## 3. Configuration with Notice
 To use advanced messaging (Chat, Actionbar, Titles), we use `BukkitNotice` in our configuration class.
 
 Dream-Platform default supports **Okaeri-Config** for serialization/deserialization.
@@ -121,7 +121,7 @@ public class MessageConfig extends OkaeriConfig {
 
 ---
 
-## 4. Commands (`dream-command`)
+## 4. Commands
 Commands are defined using annotations. Dependencies like `ProfileService` and `PluginConfig` are injected via constructor.
 
 **Example: `PointsCommand.java`**
@@ -185,7 +185,7 @@ public class PlayerController implements Listener {
 }
 ```
 
-## 6. Schedulers (Tasks)
+## 6. Schedulers
 
 Tasks are used for repeating actions (e.g., annoucenemts).
 
@@ -227,7 +227,7 @@ Check the [official repository](https://github.com/OkaeriPoland/okaeri-tasker) f
 
 ---
 
-## 7. Menu System (`dream-menu`) & Serialization
+## 7. Menu System & Serialization
 
 For advanced menu handling, we use the **Setup + Holder** pattern combined with custom **Serialization**. This allows us to define complex items and layouts directly in `config.yml`.
 
@@ -377,7 +377,7 @@ To open the menu for a player, simply inject the `ExampleMenuHolder` into your c
 
 ---
 
-## 8. Main Class Registration & DreamBukkitConfig
+## 8. Main Class Registration
 
 For the DI to work, all components must be registered in the main class extending `DreamBukkitPlatform`. The order matters if you have specific initialization needs, but `Okaeri-Injector` generally handles the graph automatically.
 
