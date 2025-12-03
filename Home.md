@@ -95,7 +95,7 @@ public class ProfileService {
 
 ---
 
-## 3. Configuration with Notice
+## 3. Configuration with Notices
 To use advanced messaging (Chat, Actionbar, Titles), we use `BukkitNotice` in our configuration class.
 
 Dream-Platform default supports **Okaeri-Config** for serialization/deserialization.
