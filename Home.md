@@ -1,4 +1,4 @@
-# Dream-Platform Project Documentation
+# Dream-Platform
 This documentation outlines the development standards and architecture for projects based on [Dream-Platform](https://github.com/DreamPoland/dream-platform).
 
 The architecture focuses on **Modularity**, **Dependency Injection (DI)**, and **Configuration Management**.
