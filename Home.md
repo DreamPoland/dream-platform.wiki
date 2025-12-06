@@ -215,7 +215,7 @@ It allows creating **Task Chains**, which make it incredibly easy to switch betw
 ```java
 // Example of a Chain
 this.bukkitTasker.newChain()
-    .async(() -> this.database.loadData()) // 1. Run heavy logic async
+    .supplyAsync(() -> this.database.loadData()) // 1. Run heavy logic async
     .acceptSync(data -> {
         // 2. Return to Main Thread to apply changes
         player.sendMessage("Data loaded: " + data);
